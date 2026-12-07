@@ -1,54 +1,234 @@
-<!DOCTYPE HTML>
-<html>
-	<head>
-		<script async src="https://www.googletagmanager.com/gtag/js?id=G-RKWWNQ9FWD"></script>
-		<script>
-			window.dataLayer = window.dataLayer || [];
-			function gtag(){dataLayer.push(arguments);}
-			gtag('js', new Date());
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Dheeraj Mittal · Software Developer</title>
+	<!-- TODO: tune the description once the about text is final -->
+	<meta name="description" content="Dheeraj Mittal is a software developer working on cloud, data and backend systems. About, experience, selected projects and how to get in touch.">
+	<meta name="author" content="Dheeraj Mittal">
+	<meta name="theme-color" content="#14213d">
+	<link rel="canonical" href="https://dheerajmittal.com/">
 
-			gtag('config', 'G-RKWWNQ9FWD');
-		</script>
-		<title>Dheeraj Mittal</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload">
-		<div id="wrapper">
-			<div id="bg"></div>
-			<div id="overlay"></div>
-			<div id="main">
+	<!-- Favicon -->
+	<link rel="icon" href="assets/site/favicon.svg" type="image/svg+xml">
+	<link rel="icon" href="assets/site/favicon-32.png" sizes="32x32" type="image/png">
+	<link rel="apple-touch-icon" href="assets/site/apple-touch-icon.png">
 
-				<!-- Header -->
-					<header id="header">
-						<h1>Dheeraj Mittal</h1>
-						<p>Software Developer &nbsp;&bull;&nbsp; Optimist &nbsp;&bull;&nbsp; Love to Explore</p>
-						<nav>
-							<ul>
-								<li><a href="https://twitter.com/dheerajmittal99"        class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-								<li><a href="https://www.facebook.com/dheerajmitta99"    class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
-								<li><a href="https://www.instagram.com/_dheerajmittal"   class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-								<li><a href="https://github.com/dmhere"                  class="icon brands fa-github"><span class="label">Github</span></a></li>
-								<li><a href="https://medium.com/@dheerajmittal99"        class="icon brands fa-medium"><span class="label">Medium</span></a></li>
-								<li><a href="https://www.linkedin.com/in/dheeraj-mittal" class="icon brands fa-linkedin"><span class="label">LinkedIn</span></a></li>
-								<li><a href="mailto:dheerajmittal99@gmail.com"           class="icon solid fa-envelope"><span class="label">Email</span></a></li>
-							</ul>
-						</nav>
-					</header>
+	<!-- Social preview (Open Graph + Twitter/X) -->
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="Dheeraj Mittal">
+	<meta property="og:title" content="Dheeraj Mittal · Software Developer">
+	<meta property="og:description" content="Software developer working on cloud, data and backend systems. About, experience, projects and contact.">
+	<meta property="og:url" content="https://dheerajmittal.com/">
+	<meta property="og:image" content="https://dheerajmittal.com/assets/site/og-image.png">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="630">
+	<meta property="og:image:alt" content="Dheeraj Mittal, Software Developer">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:site" content="@dheerajmittal99">
+	<meta name="twitter:creator" content="@dheerajmittal99">
 
-				<!-- Footer -->
-					<footer id="footer">
-						<span class="copyright">&copy; Dheeraj Mittal. Design: <a href="http://html5up.net">HTML5 UP</a>.</span>
-					</footer>
+	<!-- Structured data for search engines -->
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@type": "Person",
+		"name": "Dheeraj Mittal",
+		"url": "https://dheerajmittal.com/",
+		"jobTitle": "Software Developer",
+		"email": "mailto:dheerajmittal99@gmail.com",
+		"sameAs": [
+			"https://github.com/dmhere",
+			"https://www.linkedin.com/in/dheeraj-mittal",
+			"https://twitter.com/dheerajmittal99",
+			"https://medium.com/@dheerajmittal99",
+			"https://www.instagram.com/_dheerajmittal",
+			"https://www.facebook.com/dheerajmitta99"
+		]
+	}
+	</script>
 
+	<link rel="stylesheet" href="assets/css/fontawesome-all.min.css">
+	<link rel="stylesheet" href="assets/site/style.css">
+
+	<!-- Google Analytics (kept from the previous site) -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-RKWWNQ9FWD"></script>
+	<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+		gtag('js', new Date());
+		gtag('config', 'G-RKWWNQ9FWD');
+	</script>
+</head>
+<body>
+	<a class="skip" href="#main">Skip to content</a>
+
+	<header class="site-header">
+		<div class="wrap">
+			<a class="brand" href="#top">Dheeraj Mittal<span>.</span></a>
+			<nav class="site-nav" aria-label="Main">
+				<ul>
+					<li><a href="#about">About</a></li>
+					<li><a href="#experience">Experience</a></li>
+					<li><a href="#projects">Projects</a></li>
+					<li class="nav-contact"><a href="#contact">Contact</a></li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+
+	<main id="main">
+		<!-- Hero -->
+		<div class="hero" id="top">
+			<div class="wrap">
+				<p class="eyebrow">Software Developer</p>
+				<h1>Hi, I'm Dheeraj.</h1>
+				<!-- TODO: one or two sentences on what you do now -->
+				<p class="lede"><span class="todo">I build reliable software across cloud, data and backend systems. Currently a [Job title] at [Company], working on [what you work on].</span></p>
+				<div class="actions">
+					<a class="btn primary" href="#contact">Get in touch</a>
+					<a class="btn" href="#projects">See my work</a>
+					<!-- TODO: add a resume PDF (e.g. assets/site/resume.pdf) and uncomment
+					<a class="btn" href="assets/site/resume.pdf">Résumé</a>
+					-->
+				</div>
 			</div>
 		</div>
-		<script>
-			window.onload = function() { document.body.classList.remove('is-preload'); }
-			window.ontouchmove = function() { return false; }
-			window.onorientationchange = function() { document.body.scrollTop = 0; }
-		</script>
-	</body>
+
+		<!-- About -->
+		<section id="about" aria-labelledby="about-title">
+			<div class="wrap">
+				<div class="section-head">
+					<h2 id="about-title">About</h2>
+				</div>
+				<div class="two-col">
+					<div class="about-text">
+						<p>I'm a software developer and an optimist who loves to explore. I studied Electronics and Computer Engineering, where I got hooked on cloud computing, big data and distributed systems, and I've been building in that space since.</p>
+						<!-- TODO: replace with a current paragraph about your work and interests -->
+						<p class="todo">[A paragraph about what you do today, the kinds of problems you like, and what you're learning right now.]</p>
+						<p>Outside work I'm into sports (I've competed in karate at state level), and I write now and then on <a href="https://medium.com/@dheerajmittal99">Medium</a>.</p>
+						<ul class="tags" aria-label="Skills">
+							<!-- TODO: update to your current stack -->
+							<li>Python</li>
+							<li>C++</li>
+							<li>SQL</li>
+							<li>AWS</li>
+							<li>Cloud computing</li>
+							<li>Big data / Hadoop</li>
+							<li>Machine learning</li>
+							<li>Ansible</li>
+							<li>Nginx</li>
+							<li>Data structures &amp; algorithms</li>
+						</ul>
+					</div>
+					<dl class="facts">
+						<div><dt>Currently</dt><dd class="todo">[Job title] at [Company]</dd></div>
+						<div><dt>Based in</dt><dd class="todo">[City, Country]</dd></div>
+						<div><dt>Education</dt><dd><span class="todo">[University]</span>, B.E. Electronics &amp; Computer Engineering</dd></div>
+						<div><dt>Focus</dt><dd>Cloud, data &amp; backend systems</dd></div>
+					</dl>
+				</div>
+			</div>
+		</section>
+
+		<!-- Experience -->
+		<section id="experience" aria-labelledby="experience-title">
+			<div class="wrap">
+				<div class="section-head">
+					<h2 id="experience-title">Experience</h2>
+					<p>Where I've worked and what I did there.</p>
+				</div>
+				<!-- TODO: replace every role below with your real history (newest first) -->
+				<ol class="timeline">
+					<li class="role current">
+						<div class="when todo">[Month Year] – Present</div>
+						<div>
+							<h3><span class="todo">[Job title]</span> <span class="org">· <span class="todo">[Company]</span></span><span class="badge">Current</span></h3>
+							<ul class="todo">
+								<li>[What you own or build, in one line.]</li>
+								<li>[A result you're proud of, with a number if you have one.]</li>
+								<li>[Main technologies.]</li>
+							</ul>
+						</div>
+					</li>
+					<li class="role">
+						<div class="when todo">[Month Year] – [Month Year]</div>
+						<div>
+							<h3><span class="todo">[Job title]</span> <span class="org">· <span class="todo">[Company]</span></span></h3>
+							<p class="todo">[One or two lines on the role and its impact.]</p>
+						</div>
+					</li>
+					<li class="role">
+						<div class="when todo">[Month Year] – [Month Year]</div>
+						<div>
+							<h3><span class="todo">[Internship / earlier role]</span> <span class="org">· <span class="todo">[Company]</span></span></h3>
+							<p class="todo">[One or two lines on the role and its impact.]</p>
+						</div>
+					</li>
+				</ol>
+			</div>
+		</section>
+
+		<!-- Projects -->
+		<section id="projects" aria-labelledby="projects-title">
+			<div class="wrap">
+				<div class="section-head">
+					<h2 id="projects-title">Selected projects</h2>
+					<p>Things I've built or contributed to.</p>
+				</div>
+				<!-- TODO: replace these cards with real projects -->
+				<div class="grid">
+					<article class="card">
+						<h3 class="todo">[Project name]</h3>
+						<p class="todo">[What it does and why it matters, in a sentence or two.]</p>
+						<div class="stack todo">[Python · AWS · …]</div>
+						<a href="https://github.com/dmhere">View on GitHub →</a>
+					</article>
+					<article class="card">
+						<h3 class="todo">[Project name]</h3>
+						<p class="todo">[What it does and why it matters, in a sentence or two.]</p>
+						<div class="stack todo">[Stack]</div>
+						<a href="https://github.com/dmhere">View on GitHub →</a>
+					</article>
+					<article class="card">
+						<h3 class="todo">[Project or article]</h3>
+						<p class="todo">[A talk, post or side project worth showing.]</p>
+						<div class="stack todo">[Stack]</div>
+						<a href="https://medium.com/@dheerajmittal99">Read on Medium →</a>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<!-- Contact -->
+		<section id="contact" class="contact" aria-labelledby="contact-title">
+			<div class="wrap">
+				<h2 id="contact-title">Let's talk</h2>
+				<p>Have a project, a role or just a question? The fastest way to reach me is email.</p>
+				<div class="actions">
+					<a class="btn primary" href="mailto:dheerajmittal99@gmail.com"><i class="fas fa-envelope" aria-hidden="true"></i> dheerajmittal99@gmail.com</a>
+					<a class="btn" href="https://www.linkedin.com/in/dheeraj-mittal"><i class="fab fa-linkedin" aria-hidden="true"></i> LinkedIn</a>
+				</div>
+				<ul class="socials">
+					<li><a href="https://github.com/dmhere" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a></li>
+					<li><a href="https://www.linkedin.com/in/dheeraj-mittal" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a></li>
+					<li><a href="https://twitter.com/dheerajmittal99" aria-label="Twitter / X"><i class="fab fa-twitter" aria-hidden="true"></i></a></li>
+					<li><a href="https://medium.com/@dheerajmittal99" aria-label="Medium"><i class="fab fa-medium-m" aria-hidden="true"></i></a></li>
+					<li><a href="https://www.instagram.com/_dheerajmittal" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a></li>
+					<li><a href="https://www.facebook.com/dheerajmitta99" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a></li>
+				</ul>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="wrap">
+			<span>&copy; <span id="year">2026</span> Dheeraj Mittal</span>
+			<a href="#top">Back to top ↑</a>
+		</div>
+	</footer>
+
+	<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
 </html>
