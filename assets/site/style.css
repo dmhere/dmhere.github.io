@@ -3,7 +3,7 @@ VOICE   Confident, warm, a little playful; an engineer who moves systems to the 
 IDEA    A climb from the ground (datacenter skyline) up through cloud layers, then a flight path of a career.
 PICTURE Layered skyline + parallax cloud banks + sun, driven by scroll; a horizontal flight route with stops.
 COLOUR  Sky blue field that deepens with altitude, white clouds, coral sun accent, deep ink. Night: same scene, moonlit.
-TYPE    Unbounded (display) + Figtree (text). LAYOUT: two pinned scroll scenes, then calm content bands.
+TYPE    Instrument Serif (display) + Inter (text, small headings). LAYOUT: two pinned scroll scenes, then calm content bands.
 */
 :root {
 	color-scheme: light dark;
@@ -24,8 +24,8 @@ TYPE    Unbounded (display) + Figtree (text). LAYOUT: two pinned scroll scenes, 
 	--city: #23405f;
 	--city-2: #34587f;
 	--window: #ffd37a;
-	--display: "Unbounded", "Figtree", system-ui, sans-serif;
-	--text: "Figtree", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+	--display: "Instrument Serif", Georgia, "Times New Roman", serif;
+	--text: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 @media (prefers-color-scheme: dark) {
 	:root {
@@ -50,10 +50,12 @@ TYPE    Unbounded (display) + Figtree (text). LAYOUT: two pinned scroll scenes, 
 
 *, *::before, *::after { box-sizing: border-box; min-width: 0; }
 html { -webkit-text-size-adjust: 100%; scroll-padding-top: 72px; }
-body { margin: 0; background: var(--paper); color: var(--ink); font: 400 17px/1.6 var(--text); overflow-x: clip; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 16.5px/1.6 var(--text); font-feature-settings: "cv11", "ss01"; overflow-x: clip; }
 a { color: var(--accent-ink); text-underline-offset: 3px; }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
-h1, h2, h3 { font-family: var(--display); font-weight: 700; line-height: 1.08; text-wrap: balance; margin: 0; }
+h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.02; text-wrap: balance; margin: 0; letter-spacing: -.01em; }
+h3 { font-family: var(--text); font-weight: 650; line-height: 1.25; letter-spacing: -.015em; }
+h1 em, h2 em { font-style: italic; }
 .skip { position: absolute; left: -999px; top: 0; z-index: 50; background: var(--paper); padding: .5rem 1rem; }
 .skip:focus { left: 1rem; top: 1rem; }
 .visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
@@ -61,7 +63,7 @@ h1, h2, h3 { font-family: var(--display); font-weight: 700; line-height: 1.08; t
 /* ---------- Header ---------- */
 .site-header { position: fixed; inset: 0 0 auto; z-index: 20; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 14px max(4vw, 16px); color: #fff; transition: background .3s, color .3s, box-shadow .3s; }
 .site-header.solid { background: color-mix(in srgb, var(--paper) 90%, transparent); color: var(--ink); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); box-shadow: 0 1px 0 var(--line); }
-.brand { font: 700 15px/1 var(--display); color: inherit; text-decoration: none; letter-spacing: -.01em; }
+.brand { font: 400 22px/1 var(--display); color: inherit; text-decoration: none; letter-spacing: -.01em; }
 .site-nav ul { display: flex; flex-wrap: wrap; gap: 4px 22px; list-style: none; margin: 0; padding: 0; }
 .site-nav a { color: inherit; text-decoration: none; font-weight: 600; font-size: 15px; opacity: .9; }
 .site-nav a:hover { opacity: 1; text-decoration: underline; }
@@ -94,9 +96,9 @@ h1, h2, h3 { font-family: var(--display); font-weight: 700; line-height: 1.08; t
 .beat-2 { opacity: var(--o2, 0); transform: translateY(calc((.5 - var(--p)) * 12vh)); }
 .beat-3 { align-content: start; padding-top: max(100px, 14vh); opacity: clamp(0, calc((var(--p) - .72) * 5), 1); transform: translateY(calc((.86 - var(--p)) * 14vh)); }
 .kicker { font-weight: 700; font-size: 15px; margin: 0 0 14px; letter-spacing: .02em; }
-.beat-1 h1 { font-size: clamp(44px, 9vw, 112px); letter-spacing: -.03em; }
+.beat-1 h1 { font-size: clamp(60px, 11vw, 140px); letter-spacing: -.02em; line-height: .95; }
 .beat-1 .role { font-size: clamp(18px, 2.4vw, 26px); font-weight: 600; margin: 18px 0 0; }
-.beat h2 { font-size: clamp(30px, 5.2vw, 56px); letter-spacing: -.02em; }
+.beat h2 { font-size: clamp(40px, 6.4vw, 76px); }
 .beat p.say { font-size: clamp(17px, 2vw, 21px); margin: 16px 0 0; max-width: 36rem; }
 .scroll-cue { position: absolute; left: 50%; bottom: 22px; transform: translateX(-50%); font-size: 14px; font-weight: 600; opacity: clamp(0, calc(1 - var(--p) * 8), 1); display: flex; flex-direction: column; align-items: center; gap: 6px; }
 .scroll-cue::after { content: ""; width: 2px; height: 28px; background: currentColor; animation: cue 1.6s ease-in-out infinite; transform-origin: top; }
@@ -104,14 +106,14 @@ h1, h2, h3 { font-family: var(--display); font-weight: 700; line-height: 1.08; t
 
 .stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 26px; max-width: 34rem; }
 .stat { background: rgba(255, 255, 255, .14); border: 1px solid rgba(255, 255, 255, .3); border-radius: 16px; padding: 14px 16px; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); text-shadow: none; }
-.stat b { display: block; font: 700 clamp(24px, 3.4vw, 34px)/1.1 var(--display); }
+.stat b { display: block; font: 400 clamp(32px, 4.2vw, 44px)/1 var(--display); margin-bottom: 4px; }
 .stat span { font-size: 14px; opacity: .9; }
 
 /* ---------- Scene 2: flight path ---------- */
 .flight { position: relative; height: var(--flight-h, 400vh); background: var(--paper); --q: 0; }
 .flight .stage { color: var(--ink); background: linear-gradient(180deg, var(--paper) 0%, var(--band) 100%); display: grid; grid-template-rows: auto 1fr; }
 .flight-head { padding: 96px max(6vw, 20px) 0; }
-.flight-head h2 { font-size: clamp(28px, 4.4vw, 48px); letter-spacing: -.02em; }
+.flight-head h2 { font-size: clamp(40px, 5.6vw, 64px); }
 .flight-head p { margin: 8px 0 0; color: var(--muted); }
 .track-wrap { position: relative; align-self: center; }
 .track { position: relative; list-style: none; margin: 0; display: flex; gap: clamp(18px, 3vw, 40px); padding: 70px max(6vw, 20px) 30px; width: max-content; align-items: flex-start; transform: translateX(calc(var(--q) * var(--track-shift, 0px) * -1)); will-change: transform; }
@@ -122,7 +124,7 @@ h1, h2, h3 { font-family: var(--display); font-weight: 700; line-height: 1.08; t
 .stop { position: relative; flex: none; width: min(78vw, 340px); background: var(--paper); border: 1px solid var(--line); border-radius: 20px; padding: 22px 22px 24px; box-shadow: 0 18px 40px -24px rgba(13, 27, 42, .45); }
 .stop::before { content: ""; position: absolute; top: -40px; left: 26px; width: 16px; height: 16px; border-radius: 50%; background: var(--paper); border: 4px solid var(--accent); }
 .stop .when { font-weight: 700; color: var(--accent-ink); font-size: 14px; }
-.stop h3 { font-size: 19px; margin: 6px 0 2px; letter-spacing: -.01em; }
+.stop h3 { font-size: 18px; margin: 6px 0 2px; }
 .stop .org { color: var(--muted); font-weight: 600; font-size: 15px; }
 .stop ul { margin: 12px 0 0; padding-left: 18px; font-size: 15.5px; }
 .stop li + li { margin-top: 6px; }
@@ -133,7 +135,7 @@ h1, h2, h3 { font-family: var(--display); font-weight: 700; line-height: 1.08; t
 .band { padding: clamp(56px, 8vw, 104px) max(6vw, 20px); }
 .band.tint { background: var(--band); }
 .inner { max-width: 1160px; margin-inline: auto; }
-.band h2 { font-size: clamp(28px, 4vw, 44px); letter-spacing: -.02em; margin-bottom: 12px; }
+.band h2 { font-size: clamp(40px, 5.6vw, 64px); margin-bottom: 12px; }
 .lead { color: var(--muted); font-size: 19px; max-width: 44rem; margin: 0 0 36px; }
 
 .about { display: grid; gap: 40px; }
@@ -148,8 +150,8 @@ h1, h2, h3 { font-family: var(--display); font-weight: 700; line-height: 1.08; t
 .grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); }
 .card { background: var(--paper); border: 1px solid var(--line); border-radius: 20px; padding: 26px; display: flex; flex-direction: column; gap: 10px; transition: transform .2s, box-shadow .2s; }
 .card:hover { transform: translateY(-3px); box-shadow: 0 20px 40px -28px rgba(13, 27, 42, .5); }
-.card .figure { font: 700 34px/1 var(--display); color: var(--accent-ink); }
-.card h3 { font-size: 19px; letter-spacing: -.01em; }
+.card .figure { font: 400 46px/1 var(--display); color: var(--accent-ink); }
+.card h3 { font-size: 18px; }
 .card p { margin: 0; color: var(--muted); flex: 1; }
 .card .stack { font-size: 14px; font-weight: 600; color: var(--ink); }
 
@@ -159,7 +161,7 @@ h1, h2, h3 { font-family: var(--display); font-weight: 700; line-height: 1.08; t
 .awards span { color: var(--muted); font-size: 15.5px; }
 
 .contact { text-align: center; background: linear-gradient(var(--paper), var(--band)); }
-.contact h2 { font-size: clamp(34px, 6vw, 64px); }
+.contact h2 { font-size: clamp(52px, 9vw, 104px); }
 .contact .lead { margin-inline: auto; }
 .actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
 .btn { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 22px; border-radius: 99px; font-weight: 700; text-decoration: none; border: 1px solid var(--line); background: var(--paper); color: var(--ink); }
